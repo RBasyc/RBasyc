@@ -1,0 +1,41 @@
+<svg width="900" height="110" viewBox="0 0 900 110" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="f-wave1" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="f-wave2" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0.22"/>
+    </linearGradient>
+    <clipPath id="f-clip">
+      <rect x="0" y="0" width="900" height="110" rx="14"/>
+    </clipPath>
+  </defs>
+  <style>
+    @keyframes waveA {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-450px); }
+    }
+    @keyframes waveB {
+      0% { transform: translateX(-450px); }
+      100% { transform: translateX(0); }
+    }
+    .w1 { animation: waveA 10s linear infinite; }
+    .w2 { animation: waveB 14s linear infinite; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+  </style>
+  <g clip-path="url(#f-clip)">
+    <rect x="0" y="0" width="900" height="110" fill="#0D1117"/>
+    <g class="w1">
+      <path d="M0 58 Q 112.5 34, 225 58 T 450 58 T 675 58 T 900 58 T 1125 58 T 1350 58 L 1350 110 L 0 110 Z" fill="url(#f-wave1)"/>
+    </g>
+    <g class="w2">
+      <path d="M0 68 Q 112.5 90, 225 68 T 450 68 T 675 68 T 900 68 T 1125 68 T 1350 68 L 1350 110 L 0 110 Z" fill="url(#f-wave2)"/>
+    </g>
+    <text x="450" y="42" text-anchor="middle" fill="#94A3B8" font-size="13" class="mono">千万不要轻易地进入别人的灵质空间 — Basyc · basyc.cloud</text>
+  </g>
+  <rect x="0.6" y="0.6" width="898.8" height="108.8" rx="14" stroke="#30363D" stroke-width="1.2"/>
+</svg>
