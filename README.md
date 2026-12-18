@@ -85,15 +85,15 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,py,go,react,vue,vite,tailwind,sass,astro,nodejs,fastapi&perline=12&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,js,py,go,react,vue,vite,tailwind,sass,astro,nodejs,fastapi&perline=12&theme=light" />
-    <img alt="Core Stack" src="https://skillicons.dev/icons?i=ts,js,py,go,react,vue,vite,tailwind,sass,astro,nodejs,fastapi&perline=12&theme=dark" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Cpy%2Cgo%2Creact%2Cvue%2Cvite%2Ctailwind%2Csass%2Castro%2Cnodejs%2Cfastapi&perline=12&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Cpy%2Cgo%2Creact%2Cvue%2Cvite%2Ctailwind%2Csass%2Castro%2Cnodejs%2Cfastapi&perline=12&theme=light" />
+    <img alt="Core Stack" src="https://skillicons.dev/icons?i=ts%2Cjs%2Cpy%2Cgo%2Creact%2Cvue%2Cvite%2Ctailwind%2Csass%2Castro%2Cnodejs%2Cfastapi&perline=12&theme=dark" />
   </picture>
   <br /><br />
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=express,pinia,postgres,mongodb,mysql,docker,git,github,figma,vim,postman,linux&perline=12&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=express,pinia,postgres,mongodb,mysql,docker,git,github,figma,vim,postman,linux&perline=12&theme=light" />
-    <img alt="Backend & Engineering Tools" src="https://skillicons.dev/icons?i=express,pinia,postgres,mongodb,mysql,docker,git,github,figma,vim,postman,linux&perline=12&theme=dark" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=express%2Cpinia%2Cpostgres%2Cmongodb%2Cmysql%2Cdocker%2Cgit%2Cgithub%2Cfigma%2Cvim%2Cpostman%2Clinux&perline=12&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=express%2Cpinia%2Cpostgres%2Cmongodb%2Cmysql%2Cdocker%2Cgit%2Cgithub%2Cfigma%2Cvim%2Cpostman%2Clinux&perline=12&theme=light" />
+    <img alt="Backend & Engineering Tools" src="https://skillicons.dev/icons?i=express%2Cpinia%2Cpostgres%2Cmongodb%2Cmysql%2Cdocker%2Cgit%2Cgithub%2Cfigma%2Cvim%2Cpostman%2Clinux&perline=12&theme=dark" />
   </picture>
 </div>
 
